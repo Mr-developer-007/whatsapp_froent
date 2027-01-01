@@ -11,5 +11,6 @@ export default defineConfig({
     port: 3003,
     host: "0.0.0.0",
     strictPort: true,
+    allowedHosts: ["whatsapp.cheon.shop"],
   },
 })
